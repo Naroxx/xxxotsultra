@@ -25,11 +25,11 @@
 	"clientFilesSha256": "6017837eb44a57ee7a5a002af44a17d7fe65982c508a799339c9d0ae9b23ff92",
 	"clientExecutable": "XXXOTSULTRA.exe",
 	"otclient": {
-		"version": "2026.12.22",
-		"url": "https://github.com/Naroxx/xxxots/releases/download/otclient-ultra-2026.12.22/XXXOTSULTRA-OTClient.zip",
-		"sha256": "a846209a36fc923cc0b4252071ad445fa98f7b2b17ee4e1935691d49bad1acb6",
-		"filesUrl": "https://github.com/Naroxx/xxxots/releases/download/otclient-ultra-2026.12.22/XXXOTSULTRA-OTClient.files.gz",
-		"filesSha256": "a06e3be1ee3e6cf89fc8eceace9c5aa23de82973fe011f916e22606be61707b8",
+		"version": "2026.12.23",
+		"url": "https://github.com/Naroxx/xxxots/releases/download/otclient-ultra-2026.12.23/XXXOTSULTRA-OTClient.zip",
+		"sha256": "86eadcae4663065f6e772a7d3a9143df095df166e9e5a16f5feb4b52b2a80ab5",
+		"filesUrl": "https://github.com/Naroxx/xxxots/releases/download/otclient-ultra-2026.12.23/XXXOTSULTRA-OTClient.files.gz",
+		"filesSha256": "fcd16a341b3ff5d3022624bbe9a79bdcafeccf063dcc54ed39f2cad9ac6f9fb1",
 		"executable": "XXXOTSULTRA-OTClient.exe",
 		"folder": "XXXOTSULTRA-OTClient",
 		"sizeMb": 279
